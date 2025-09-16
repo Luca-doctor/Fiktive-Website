@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LIVO – Visuelles Business-OS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js" defer></script>
+    <script type="module" src="assets/app.js" defer></script>
+</head>
+<body>
+    <div id="app" class="app-shell">
+        <div id="login-overlay" class="login-overlay" aria-hidden="true"></div>
+        <header class="app-header" aria-label="LIVO Navigation">
+            <div class="logo" role="banner">
+                <span class="logo-mark">LIVO</span>
+                <span class="logo-sub">Visuelles Business-OS</span>
+            </div>
+            <div class="search-wrapper">
+                <input type="search" id="global-search" placeholder="Suchen… (/)" aria-label="Global suchen" />
+            </div>
+            <nav class="app-nav" aria-label="Hauptnavigation">
+                <a href="#/" class="nav-link" data-route="/">Dashboard</a>
+                <a href="#/finance" class="nav-link" data-route="/finance">Finance</a>
+                <a href="#/settings" class="nav-link" data-route="/settings">Settings</a>
+                <a href="#/import" class="nav-link" data-route="/import">Import</a>
+                <a href="#/audit" class="nav-link" data-route="/audit">Audit</a>
+            </nav>
+            <div class="user-menu" aria-label="Nutzerbereich">
+                <span id="current-user" class="user-name"></span>
+                <button id="logout-btn" class="btn ghost" type="button">Logout</button>
+            </div>
+        </header>
+        <main id="view-container" class="view-container" tabindex="-1"></main>
+    </div>
+</body>
+</html>
